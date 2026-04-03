@@ -4,4 +4,5 @@ console.log("jjjj")
 console.log("kkkk")
 console.log("Hey shailesh")
 console.log("Hey Pathak")
+console.log("after terminal cut")
 
